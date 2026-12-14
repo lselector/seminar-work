@@ -37,7 +37,7 @@ s-aa-index, s-youtube, s-layoffs or s-hiring.
 
 The wording of pages 3, 5, 7 to 10 comes from
 config/skeleton.json, the one place that text lives.
-Their first pictures are the ones in work/assets;
+Their first pictures are the ones in assets/;
 the update steps refresh them later.
 
 Script boxes get a red border and no fill. Fill a box by hand

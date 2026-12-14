@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Extract the top 25 of the Arena Agent Code leaderboard.
 
-Usage (from work/):
+Usage (from the repo root):
   python -m sources.leaderboard
 
 Description:
@@ -46,7 +46,7 @@ from openpyxl.styles import (
 
 from sources import element_shot as E
 
-# work/data, whatever directory the command runs from.
+# <repo root>/data, whatever directory the command runs from.
 DATA_DIR = os.path.join(
     os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
     "data")

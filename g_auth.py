@@ -19,7 +19,7 @@ the Slides API, then deletes it, and prints a verdict.
 
 Put the OAuth client here first:
 
-    work/credentials/client_secret.json
+    credentials/client_secret.json
 
 That path is gitignored. Get the folder id from the address
 bar with the folder open in Drive:

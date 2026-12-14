@@ -4,7 +4,7 @@ Run every test module in this directory, each in its own
 process, and exit non-zero if any test failed.
 
 Usage:
-    python3 -m tests          from work/
+    python3 -m tests          from the repo root
 
 Created: 2026-09-14
 Last updated: 2026-09-14

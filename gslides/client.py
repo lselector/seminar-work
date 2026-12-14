@@ -26,7 +26,7 @@ import os
 import sys
 from datetime import datetime
 
-# work/ is one level above this package.
+# The repo root is one level above this package.
 ROOT = os.path.dirname(
     os.path.dirname(os.path.abspath(__file__)))
 CONFIG_DIR = os.path.join(ROOT, "config")

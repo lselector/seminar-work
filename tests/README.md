@@ -1,6 +1,6 @@
 # tests
 
-Offline. Run from `work/`:
+Offline. Run from the repo root:
 
     python3 -m tests                 all
     python3 -m tests.test_gdeck      one file

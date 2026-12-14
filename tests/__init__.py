@@ -1,5 +1,5 @@
 """
-Offline tests. Run all from work/ with:
+Offline tests. Run all from the repo root with:
 
     python3 -m tests
 

@@ -78,8 +78,9 @@ and the source URLs live in `config/gslides.json`.
 
 ## The weekly routine
 
-Run these from `work/`. Every command takes an optional date
-(`2026-09-18`). Without one it works on this week's seminar:
+Run these from the repo root (`seminar-work/`). Every
+command takes an optional date (`2026-09-18`). Without one
+it works on this week's seminar:
 the coming Friday, which on a Friday is today until 3 pm US
 Eastern time, when the seminar is over. From 3 pm on Friday
 every step moves to the next week's deck, so Friday evening
@@ -261,12 +262,12 @@ created. Keep working in the deck Step 1 made.
 
 ## How the directory is organised
 
-Run everything from `work/`. The commands are the only Python
-files at the top; everything else lives in a directory with
-one job and a `README.md` of its own.
+Run everything from the repo root. The commands are the
+only Python files at the top; everything else lives in a
+directory with one job and a `README.md` of its own.
 
 ```
-work/
+seminar-work/
   g1_new_deck.py ... g9_deck_text.py   the commands you run
   g_auth.py                            one-time Google sign-in
   README.md, ADD.md                    this guide, the design

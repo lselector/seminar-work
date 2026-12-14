@@ -1,7 +1,7 @@
 # probes
 
 Tools that talk to Google, for checking things by hand.
-Run from `work/`, for example `python3 probes/render_deck.py ID`.
+Run from the repo root, for example `python3 probes/render_deck.py ID`.
 
 | File | Does |
 |---|---|

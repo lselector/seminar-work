@@ -51,7 +51,7 @@ from datetime import datetime
 
 from layout.deck_parser import image_manifest, parse_deck_file
 
-# work/data, whatever directory the command runs from.
+# <repo root>/data, whatever directory the command runs from.
 DATA_DIR = os.path.join(
     os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
     "data")

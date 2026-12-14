@@ -299,8 +299,8 @@ def test_sidecar_path_is_derived():
     """The deleted file sits beside the deck file."""
     from layout.deck_parser import deleted_sidecar_path
     assert deleted_sidecar_path(
-        "work/2026-09-18-AI-News.md"
-    ) == "work/2026-09-18-AI-News-deleted.md"
+        "decks/2026-09-18-AI-News.md"
+    ) == "decks/2026-09-18-AI-News-deleted.md"
 
 
 # --------------------------------------------------------------
